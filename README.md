@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Keyword Project
 
 This project has two folders:
@@ -81,3 +82,7 @@ Not-found response:
   "message": "No website found for this domain in the top 100 results."
 }
 ```
+=======
+# domain_rank
+domain rank check by keyword
+>>>>>>> 8715838cbac1b3522b5f84271476918fd1af6943
